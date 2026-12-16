@@ -1,0 +1,28 @@
+# developskill
+
+Java 21 and Spring Boot practice project. I use it to learn modern Java, practise DSA, and build a CI pipeline.
+
+![Java CI](https://github.com/SourabhIngle/Practice-DSA-new-feature/actions/workflows/ci.yml/badge.svg)
+
+## What is inside
+
+- **Java records:** `RecordDemo` with a compact constructor for validation
+- **DSA practice:**
+  - Two Sum (HashMap)
+  - Contains Duplicate (HashSet)
+  - Valid Anagram (`int[26]` array and HashMap versions)
+- **CI pipeline:** GitHub Actions builds the project and runs tests on every push
+
+## Tech stack
+
+Java 21, Spring Boot, Maven, GitHub Actions
+
+## How to run
+
+```bash
+mvn clean verify
+```
+
+## Author
+
+Sourabh Ingle, Backend Developer (Java, Spring Boot)

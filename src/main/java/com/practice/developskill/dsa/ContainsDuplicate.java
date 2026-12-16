@@ -17,10 +17,23 @@ public class ContainsDuplicate {
 
     }
 
+    //From Scratch
+    private static boolean containDuplicate(int[] ints) {
+        for (int i = 0; i < ints.length; i++) {
+            for (int j = i + 1; j < ints.length; j++)
+                if (ints[i] == ints[j]) {
+                    return true;
+                }
+        }
+        return false;
+    }
+
     public static void main(String[] args) {
 
         System.out.println(containsDuplicate(new int[]{2, 1, 6, 3, 4, 8, 5})); // false
         System.out.println(containsDuplicate(new int[]{2, 1, 6, 3, 2}));       // true
         System.out.println(containsDuplicate(new int[]{}));                    // false (empty)
-        System.out.println(containsDuplicate(new int[]{7}));      }
+        System.out.println(containsDuplicate(new int[]{7}));
+        System.out.println(containDuplicate(new int[]{2, 3, 4, 2, 6, 7, 8, 5}));
+    }
 }

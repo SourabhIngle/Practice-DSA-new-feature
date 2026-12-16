@@ -13,6 +13,7 @@ public class TwoSum {
         for (int i = 0; i < nums.length; i++) {
             int need = target - nums[i];
             if (seen.containsKey(need)) {
+                System.out.println("First number : " + nums[i] + " \nSecond number : " + need);
                 return new int[]{seen.get(need), i};
             }
             seen.put(nums[i], i);
@@ -22,7 +23,7 @@ public class TwoSum {
 
 
     public static void main(String[] args) {
-        System.out.println(Arrays.toString(twoSum(new int[]{16, 7, 11, -2}, 9)));
+        System.out.println(Arrays.toString(twoSum(new int[]{16,0, 7, 11, -2}, 11)));
 
     }
 
